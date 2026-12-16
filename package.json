@@ -47,7 +47,7 @@
 		"mocha": "11.8.0",
 		"should": "13.2.3",
 		"sinon": "21.1.2",
-		"tsx": "4.23.16-sos-fix-coverage.0",
+		"tsx": "4.23.16",
 		"typescript": "6.0.3"
 	},
 	"directories": {

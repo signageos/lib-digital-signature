@@ -201,8 +201,8 @@ importers:
         specifier: 21.1.2
         version: 21.1.2
       tsx:
-        specifier: 4.23.16-sos-fix-coverage.0
-        version: 4.23.16-sos-fix-coverage.0
+        specifier: 4.23.16
+        version: 4.23.16
       typescript:
         specifier: 6.0.3
         version: 6.0.3
@@ -1478,8 +1478,8 @@ packages:
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
 
-  tsx@4.23.16-sos-fix-coverage.0:
-    resolution: {integrity: sha512-Efhbn/hR39ZSz1u+Vtd/mUFkPjFxeqVQvs7m51pCXvZ/Mxfr0K0OgTDovB5iGvp7mQzpcbOLUyAcsCdRHbY6pg==}
+  tsx@4.23.16:
+    resolution: {integrity: sha512-AdAQF29QXfohymtFo7DAJVTfkiWrfPNVxlfs0vrS9Sly/FZfPBJRG308k51LNHY6lxPCdjIlxKwCGVY2kyqmKA==}
     engines: {node: '>=18.0.0'}
     hasBin: true
 
@@ -2851,7 +2851,7 @@ snapshots:
 
   tslib@2.9.1: {}
 
-  tsx@4.23.16-sos-fix-coverage.0:
+  tsx@4.23.16:
     dependencies:
       esbuild: 0.28.2
     optionalDependencies:
