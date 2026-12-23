@@ -5,7 +5,7 @@
 	"main": "./lib/cjs/index.js",
 	"module": "./lib/esm/index.js",
 	"type": "commonjs",
-	"packageManager": "pnpm@12.8.1",
+	"packageManager": "pnpm@12.10.0",
 	"files": [
 		"lib/",
 		"README.md",
